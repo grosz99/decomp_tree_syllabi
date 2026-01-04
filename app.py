@@ -744,8 +744,7 @@ def main():
             help="Order determines drill-down hierarchy"
         )
 
-        if selected_dims:
-            st.session_state.selected_dimensions = selected_dims
+        st.session_state.selected_dimensions = selected_dims
 
         st.markdown("---")
 
